@@ -1,0 +1,39 @@
+input.shadov-err{
+    animation: shadov1 0.2s ease;
+    border: 1px red solid;
+    color: red;
+}
+
+input.shadov-ok{
+    animation: shadov2 0.2s ease;
+    border: 1px rgb(20, 244, 28) solid;
+    color: rgb(20, 244, 28);
+}
+
+@keyframes shadov1{
+    0%,100%{
+        margin-left: 0;
+    }
+
+    20%, 80%{
+        margin-left: -12;
+    }
+
+    40%, 60%{
+        margin-left: 12;
+    }
+}
+
+@keyframes shadov2{
+    0%,100%{
+        margin-left: 0;
+    }
+
+    20%, 80%{
+        margin-left: -12;
+    }
+
+    40%, 60%{
+        margin-left: 12;
+    }
+}
